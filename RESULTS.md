@@ -73,13 +73,13 @@
 ## Fashion-MNIST Ranking
 | Learner | first | second | third |
 |---|---|---|---|
-| Gaussian Process | Uncertainty+Representativeness+Diversity | QBC | Random Sampling |
+| Gaussian Process | Uncertainty+Representativeness+Diversity (hybrid) | QBC (single strategy) | Random Sampling |
 
 
 ## Vehicle Ranking
 | Learner | first | second | third |
 |---|---|---|---|
-| Gaussian Process | Uncertainty+Representativeness+Diversity | Margin | Random Sampling |
+| Gaussian Process | Uncertainty+Representativeness+Diversity (hybrid) | Margin (single strategy) | Random Sampling |
 
 
 
