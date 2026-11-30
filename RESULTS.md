@@ -27,7 +27,7 @@
 |---|---|---|---:|---:|---|
 | Logistic Regression | Margin (0.845)| Density-based (0.845)| 8 | +0.10 | Switching |
 | Random Forest | – | – | – | – | – |
-| Decision Tree | Margin (0.9220) | K-Means (0.9193) | 2 | – | Switching |
+| Decision Tree | Margin (0.9220) | K-Means (0.9193) | 2 | +1.40 | Switching |
 | MLP | – | – | – | – | – |
 
 ## 2. Vehicle (Tabular Data)
@@ -36,7 +36,7 @@
 |---|---|---|---:|---:|---|
 | Logistic Regression | Margin (0.7529) | K-Means (0.7518) | 1 | 0.38 | Switching |
 | Random Forest | – | – | – | – | – |
-| Decision Tree | Least Confidence (0.6002) | K-Means (0.5915) | 0 | – | No switching |
+| Decision Tree | Least Confidence (0.6002) | K-Means (0.5915) | 2 | -0.5980 | Random (0.6148) |
 | Neural Network | – | – | – | – | – |
 | Gaussian Naive Bayes  | – | – | – | – | – |
 
@@ -47,7 +47,7 @@
 |---|---|---|---:|---:|---|
 | Logistic Regression | Margin (0.8343)| K-Means (0.7589)| 1 | -2.43 | Static (Margin) |
 | Random Forest | – | – | – | – | – |
-| Decision Tree | QBC (0.7682) | K-Means (0.7682) | 2 | – | Switching |
+| Decision Tree | QBC (0.7682) | K-Means (0.7682) | 2 | +0.84 | Random (0.7784) |
 | MLP | – | – | – | – | – |
 
 ## 5. Fashion-MNIST (Clothing Images)
@@ -56,7 +56,7 @@
 |---|---|---|---:|---:|---|
 | Logistic Regression | Margin (0.6888)| K-Means (0.6706)| 1 | +1.99 | Switching |
 | Random Forest | – | – | – | – | – |
-| Decision Tree | Margin (0.5055) | K-Menas (0.4893) | 0 | – | No Switching |
+| Decision Tree | Margin (0.5055) | K-Menas (0.4893) | 0 | -1.12 | Random (0.5481) |
 | MLP | – | – | – | – | – |
 
 ## Metric Definitions
