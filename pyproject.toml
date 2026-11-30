@@ -16,6 +16,7 @@ dependencies = [
     "tqdm>=4.25.0",
     "flextype>=0.3.0",
     "ndlike>=0.1.1",
+    "medmnist>=3.0.2",
 ]
 authors = [
     { name = "Paul Hofman", email = "paul.hofman@ifi.lmu.de" },
