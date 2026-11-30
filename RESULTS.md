@@ -29,6 +29,7 @@
 | Random Forest | – | – | – | – | – |
 | Decision Tree | Margin (0.9220) | K-Means (0.9193) | 2 | +1.40 | Switching |
 | MLP | – | – | – | – | – |
+| Gaussian Process | QBC | Margin | Entropy | Least Confidence |
 
 ## 2. Vehicle (Tabular Data)
 
@@ -39,6 +40,7 @@
 | Decision Tree | Least Confidence (0.6002) | K-Means (0.5915) | 2 | -0.22 | Random (0.6148) |
 | Neural Network | – | – | – | – | – |
 | Gaussian Naive Bayes  | – | – | – | – | – |
+| Gaussian Process  | Uncertainty + Representativeness + Diversity | Margin | Random Sampling |
 
 
 ## 4. PneumoniaMNIST (X-Ray Images)
@@ -58,6 +60,7 @@
 | Random Forest | – | – | – | – | – |
 | Decision Tree | Margin (0.5055) | K-Menas (0.4893) | 4 | -1.12 | Random (0.5481) |
 | MLP | – | – | – | – | – |
+| Gaussian Process | Uncertainty + Representativeness + Diversity | QBC | Random Sampling |
 
 ## Metric Definitions
 
