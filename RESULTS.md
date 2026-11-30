@@ -36,7 +36,7 @@
 |---|---|---|---:|---:|---|
 | Logistic Regression | Margin (0.7529) | K-Means (0.7518) | 1 | 0.38 | Switching |
 | Random Forest | – | – | – | – | – |
-| Decision Tree | Least Confidence (0.6002) | K-Means (0.5915) | 2 | -0.5980 | Random (0.6148) |
+| Decision Tree | Least Confidence (0.6002) | K-Means (0.5915) | 2 | -0.22 | Random (0.6148) |
 | Neural Network | – | – | – | – | – |
 | Gaussian Naive Bayes  | – | – | – | – | – |
 
@@ -56,7 +56,7 @@
 |---|---|---|---:|---:|---|
 | Logistic Regression | Margin (0.6888)| K-Means (0.6706)| 1 | +1.99 | Switching |
 | Random Forest | – | – | – | – | – |
-| Decision Tree | Margin (0.5055) | K-Menas (0.4893) | 0 | -1.12 | Random (0.5481) |
+| Decision Tree | Margin (0.5055) | K-Menas (0.4893) | 4 | -1.12 | Random (0.5481) |
 | MLP | – | – | – | – | – |
 
 ## Metric Definitions
