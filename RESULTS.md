@@ -30,7 +30,6 @@
 | Decision Tree | Margin (0.9220) | K-Means (0.9193) | 2 | +1.40 | Switching |
 | MLP | – | – | – | – | – |
 | Gaussian Process | QBC | K-Means | 3 |
-| Gaussian Process - best query strategy | QBC |
 
 ## 2. Vehicle (Tabular Data)
 
