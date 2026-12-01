@@ -61,7 +61,6 @@
 | Decision Tree | Margin (0.5055) | K-Menas (0.4893) | 4 | -1.12 | Random (0.5481) |
 | MLP | – | – | – | – | – |
 | Gaussian Process | QBC | Density-based | 3 |
-| Gaussian Process - best query strategy | Uncertainty + Representativeness + Diversity |
 
 ## Make Moons Ranking
 | Learner | first | second | third |
