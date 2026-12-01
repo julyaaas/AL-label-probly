@@ -68,14 +68,14 @@
 | Learner | first | second | third |
 |---|---|---|---|
 | Gaussian Process | QBC (single strategy) | margin (single strategy) | Entropy (single strategy) |
-| Random Forest | QBC | Entropy/Least Confidence/Margin (single) | Hybrid (QBC + E-Means) | 
+| Random Forest | QBC | Entropy/Least Confidence/Margin (single) | QBC + E-Means (hybrid) | 
 
 
 ## Fashion-MNIST Ranking
 | Learner | first | second | third |
 |---|---|---|---|
 | Gaussian Process | Uncertainty+Representativeness+Diversity (hybrid) | QBC (single strategy) | Random Sampling |
-| Random Forest | Random | Margin+K-Means (Adaptive EU 10 %) | Margin+K-Means (hybrid) | 
+| Random Forest | Random | Margin + K-Means (Adaptive EU 10 %) | Margin + K-Means (hybrid) | 
 
 
 ## Vehicle Ranking
