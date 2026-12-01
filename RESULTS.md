@@ -68,6 +68,7 @@
 |---|---|---|---|
 | Gaussian Process | QBC (single strategy) | margin (single strategy) | Entropy (single strategy) |
 | Random Forest | QBC | Entropy/Least Confidence/Margin (single) | QBC + E-Means (hybrid) |
+| Decision Tree | Margin + K-Means (hybrid) | Entropy/Least Confidence/Margin (single) | Random |
 
 
 ## Fashion-MNIST Ranking
@@ -75,6 +76,7 @@
 |---|---|---|---|
 | Gaussian Process | Uncertainty+Representativeness+Diversity (hybrid) | QBC (single strategy) | Random Sampling |
 | Random Forest | Random | Margin + K-Means (Adaptive EU 10 %) | Margin + K-Means (hybrid) |
+| Decision Tree | Random | Margin (single) | Margin + K-Means (hybrid) |
 
 
 ## Vehicle Ranking
@@ -82,6 +84,7 @@
 |---|---|---|---|
 | Gaussian Process | Uncertainty+Representativeness+Diversity (hybrid) | Margin (single strategy) | Random Sampling |
 | Random Forest | Margin + K-Means (hybrid) | Margin | Margin + K-Means (Adaptive JSD=0.01) |
+| Decision Tree | Random | Least Confidence (single) | Least Confidence + K-Means (hybrid) |
 
 
 
