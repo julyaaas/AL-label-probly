@@ -29,7 +29,7 @@
 | Random Forest | QBC (0.9630) | E-Means (0.9570) | 4 | -1.45 | Static (QBC) |
 | Decision Tree | Margin (0.9220) | K-Means (0.9193) | 2 | +1.40 | Switching |
 | MLP | – | – | – | – | – |
-| Gaussian Process | QBC | K-Means | 3 | 
+| Gaussian Process | QBC | K-Means | 3 |
 | Gaussian Process - best query strategy | QBC |
 
 ## 2. Vehicle (Tabular Data)
@@ -40,7 +40,6 @@
 | Random Forest | Margin (0.7088) | E-Means (0.6991) | 8 (JSD) | +0.65 | Switching (hyb 0,7153) |
 | Decision Tree | Least Confidence (0.6002) | K-Means (0.5915) | 2 | -0.22 | Random (0.6148) |
 | Neural Network | – | – | – | – | – |
-| Gaussian Naive Bayes  | – | – | – | – | – |
 | Gaussian Process  | Margin | K-means |
 
 
@@ -62,20 +61,20 @@
 | Decision Tree | Margin (0.5055) | K-Menas (0.4893) | 4 | -1.12 | Random (0.5481) |
 | MLP | – | – | – | – | – |
 | Gaussian Process | QBC | Density-based | 3 |
-| Gaussian Process - best query strategy | Uncertainty + Representativeness + Diversity | 
+| Gaussian Process - best query strategy | Uncertainty + Representativeness + Diversity |
 
 ## Make Moons Ranking
 | Learner | first | second | third |
 |---|---|---|---|
 | Gaussian Process | QBC (single strategy) | margin (single strategy) | Entropy (single strategy) |
-| Random Forest | QBC | Entropy/Least Confidence/Margin (single) | QBC + E-Means (hybrid) | 
+| Random Forest | QBC | Entropy/Least Confidence/Margin (single) | QBC + E-Means (hybrid) |
 
 
 ## Fashion-MNIST Ranking
 | Learner | first | second | third |
 |---|---|---|---|
 | Gaussian Process | Uncertainty+Representativeness+Diversity (hybrid) | QBC (single strategy) | Random Sampling |
-| Random Forest | Random | Margin + K-Means (Adaptive EU 10 %) | Margin + K-Means (hybrid) | 
+| Random Forest | Random | Margin + K-Means (Adaptive EU 10 %) | Margin + K-Means (hybrid) |
 
 
 ## Vehicle Ranking
