@@ -26,7 +26,7 @@
 | Learner | Best Info | Best Rep | Best Switch | Improvement (PP) | Best Approach |
 |---|---|---|---:|---:|---|
 | Logistic Regression | Margin (0.845)| Density-based (0.845)| 8 | +0.10 | Switching |
-| Random Forest | – | – | – | – | – |
+| Random Forest | QBC (0.9630) | E-Means (0.9570) | 4 | -1.45 | Static (QBC) |
 | Decision Tree | Margin (0.9220) | K-Means (0.9193) | 2 | +1.40 | Switching |
 | MLP | – | – | – | – | – |
 | Gaussian Process | QBC | K-Means | 3 | 
@@ -37,7 +37,7 @@
 | Learner | Best Info | Best Rep | Best Switch | Improvement (PP) | Best Approach |
 |---|---|---|---:|---:|---|
 | Logistic Regression | Margin (0.7529) | K-Means (0.7518) | 1 | 0.38 | Switching |
-| Random Forest | – | – | – | – | – |
+| Random Forest | Margin (0.7088) | E-Means (0.6991) | 8 (JSD) | +0.65 | Switching (hyb 0,7153) |
 | Decision Tree | Least Confidence (0.6002) | K-Means (0.5915) | 2 | -0.22 | Random (0.6148) |
 | Neural Network | – | – | – | – | – |
 | Gaussian Naive Bayes  | – | – | – | – | – |
@@ -49,7 +49,7 @@
 | Learner | Best Info | Best Rep | Best Switch | Improvement (PP) | Best Approach |
 |---|---|---|---:|---:|---|
 | Logistic Regression | Margin (0.8343)| K-Means (0.7589)| 1 | -2.43 | Static (Margin) |
-| Random Forest | – | – | – | – | – |
+| Random Forest | Margin (0.8119) | E-Means	(0.8110) | 5 (stab) | +1.61 | Switching (hyb 0.8280) |
 | Decision Tree | QBC (0.7682) | K-Means (0.7682) | 2 | +0.84 | Random (0.7784) |
 | MLP | – | – | – | – | – |
 
@@ -58,7 +58,7 @@
 | Learner | Best Info | Best Rep | Best Switch | Improvement (PP) | Best Approach |
 |---|---|---|---:|---:|---|
 | Logistic Regression | Margin (0.6888)| K-Means (0.6706)| 1 | +1.99 | Switching |
-| Random Forest | – | – | – | – | – |
+| Random Forest | Margin (0.6779) | K-Means (0,6623) | 4 (EU) | +0.95 | Random (0.6938) |
 | Decision Tree | Margin (0.5055) | K-Menas (0.4893) | 4 | -1.12 | Random (0.5481) |
 | MLP | – | – | – | – | – |
 | Gaussian Process | QBC | Density-based | 3 |
