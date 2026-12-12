@@ -28,7 +28,7 @@
 | Logistic Regression | Margin (0.845)| Density-based (0.845)| 8 | +0.10 | Switching |
 | Random Forest | QBC (0.9630) | E-Means (0.9570) | 4 | -1.45 | Static (QBC) |
 | Decision Tree | Margin (0.9220) | K-Means (0.9193) | 2 | +1.40 | Switching |
-| MLP | – | – | – | – | – |
+| MLP | Margin | KMeans | 2 | – | – |
 | Gaussian Process | QBC | K-Means | 3 |
 
 ## 2. Vehicle (Tabular Data)
@@ -38,7 +38,7 @@
 | Logistic Regression | Margin (0.7529) | K-Means (0.7518) | 1 | 0.38 | Switching |
 | Random Forest | Margin (0.7088) | E-Means (0.6991) | 8 (JSD) | +0.65 | Switching (hyb 0,7153) |
 | Decision Tree | Least Confidence (0.6002) | K-Means (0.5915) | 2 | -0.22 | Random (0.6148) |
-| Neural Network | – | – | – | – | – |
+| MLP | – | – | – | – | – |
 | Gaussian Process  | Margin | K-means |
 
 
