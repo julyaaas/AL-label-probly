@@ -28,8 +28,8 @@
 | Logistic Regression | Margin (0.845)| Density-based (0.845)| 8 | +0.10 | Switching |
 | Random Forest | QBC (0.9630) | E-Means (0.9570) | 4 | -1.45 | Static (QBC) |
 | Decision Tree | Margin (0.9220) | K-Means (0.9193) | 2 | +1.40 | Switching |
-| MLP | Margin | KMeans | 2 | – | – |
-| Gaussian Process | QBC | K-Means | 3 |
+| MLP | Margin (0.9305) | K-Means (0.873) | 0 | +0.0 | Single Strategy Margin |
+| Gaussian Process | QBC | K-Means | 3 | - |
 
 ## 2. Vehicle (Tabular Data)
 
@@ -38,7 +38,7 @@
 | Logistic Regression | Margin (0.7529) | K-Means (0.7518) | 1 | 0.38 | Switching |
 | Random Forest | Margin (0.7088) | E-Means (0.6991) | 8 (JSD) | +0.65 | Switching (hyb 0,7153) |
 | Decision Tree | Least Confidence (0.6002) | K-Means (0.5915) | 2 | -0.22 | Random (0.6148) |
-| MLP | – | – | – | – | – |
+| MLP | Entropy (0.710294) | CoreSet (0.681176) | 1 | +0.05 | Switching (marginal effect) |
 | Gaussian Process  | Margin | K-means |
 
 
@@ -57,8 +57,8 @@
 |---|---|---|---:|---:|---|
 | Logistic Regression | Margin (0.6888)| K-Means (0.6706)| 1 | +1.99 | Switching |
 | Random Forest | Margin (0.6779) | K-Means (0,6623) | 4 (EU) | +0.95 | Random (0.6938) |
-| Decision Tree | Margin (0.5055) | K-Menas (0.4893) | 4 | -1.12 | Random (0.5481) |
-| MLP | – | – | – | – | – |
+| Decision Tree | Margin (0.5055) | K-Means (0.4893) | 4 | -1.12 | Random (0.5481) |
+| MLP | Margin (0.687425) | K-Means (0.63565) | 1 | +0.00261 | Switching (marginal effect) |
 | Gaussian Process | QBC | Density-based | 3 |
 
 ## Make Moons Ranking
@@ -67,6 +67,7 @@
 | Gaussian Process | QBC (single strategy) | margin (single strategy) | Entropy (single strategy) |
 | Random Forest | QBC | Entropy/Least Confidence/Margin (single) | QBC + E-Means (hybrid) |
 | Decision Tree | Margin + K-Means (hybrid) | Entropy/Least Confidence/Margin (single) | Random |
+| MLP | - | - | - |
 
 
 ## Fashion-MNIST Ranking
@@ -75,7 +76,7 @@
 | Gaussian Process | Uncertainty+Representativeness+Diversity (hybrid) | QBC (single strategy) | Random Sampling |
 | Random Forest | Random | Margin + K-Means (Adaptive EU 10 %) | Margin + K-Means (hybrid) |
 | Decision Tree | Random | Margin (single) | Margin + K-Means (hybrid) |
-
+| MLP | - | - | - |
 
 ## Vehicle Ranking
 | Learner | first | second | third |
@@ -83,7 +84,7 @@
 | Gaussian Process | Uncertainty+Representativeness+Diversity (hybrid) | Margin (single strategy) | Random Sampling |
 | Random Forest | Margin + K-Means (hybrid) | Margin | Margin + K-Means (Adaptive JSD=0.01) |
 | Decision Tree | Random | Least Confidence (single) | Least Confidence + K-Means (hybrid) |
-
+| MLP | - | - | - |
 
 
 ## Metric Definitions
